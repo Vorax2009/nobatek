@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOBATEK SpA | Desarrollo de Software y Apps Móviles</title>
+  <meta name="description" content="NOBATEK SpA - Estudio de desarrollo de software, aplicaciones móviles y soluciones digitales en Puerto Montt, Chile." />
+  <style>
+    :root {
+      --bg-main: #121415;
+      --bg-card: #1a1d1f;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --border: #2a2e32;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+    }
+    .brand-icon {
+      color: var(--accent);
+      font-family: monospace;
+      font-size: 1.5rem;
+      font-weight: 900;
+    }
+    .brand span.spa {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4.5rem 2rem 3.5rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 2rem;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #09130f;
+      font-weight: 700;
+      padding: 0.8rem 1.6rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+    h2 {
+      font-size: 1.75rem;
+      margin-bottom: 1.75rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.85rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.65rem;
+      color: #ffffff;
+    }
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+    .card-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-right: 1rem;
+    }
+    .card-links a:hover { text-decoration: underline; }
+    .company-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+    .company-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.25rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding: 2rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <span class="brand-icon">&lt;N&gt;</span>
+      <span>NOBATEK <span class="spa">SpA</span></span>
+    </div>
+    <nav>
+      <a href="#aplicaciones">Aplicaciones</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#empresa">Empresa</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="badge">Software &bull; Apps Móviles &bull; Innovación Digital</div>
+    <h1>Transformamos ideas en software práctico y aplicaciones móviles</h1>
+    <p>
+      En <strong>NOBATEK SpA</strong> diseñamos, desarrollamos y publicamos herramientas digitales pensadas para simplificar la productividad diaria, la organización personal y la gestión multimedia.
+    </p>
+    <a href="#aplicaciones" class="btn">Explorar aplicaciones</a>
+  </div>
+
+  <section id="aplicaciones">
+    <h2>Nuestras Aplicaciones</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>OmniTask</h3>
+          <p>
+            Aplicación integral de organización personal y familiar: calendario inteligente, gestión de tareas del hogar, seguimiento de hábitos, bienestar y widgets rápidos para Android.
+          </p>
+        </div>
+        <div class="card-links">
+          <a href="privacidad-omnitask.html">Política de Privacidad</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>FotoPrint</h3>
+          <p>
+            Herramienta móvil optimizada para preparar, encuadrar e imprimir fotografías y documentos directamente desde dispositivos Android en formatos estándar y papel fotográfico.
+          </p>
+        </div>
+        <div class="card-links">
+          <a href="privacidad-fotoprint.html">Política de Privacidad</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Áreas de Desarrollo</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Aplicaciones Android y Multiplataforma</h3>
+        <p>Desarrollo de aplicaciones nativas e híbridas con arquitectura moderna, alto rendimiento y publicación en Google Play.</p>
+      </div>
+      <div class="card">
+        <h3>Software a Medida</h3>
+        <p>Diseño y programación de sistemas informáticos, automatización de procesos y aplicaciones web progresivas (PWA).</p>
+      </div>
+      <div class="card">
+        <h3>Videojuegos y Experiencias Interactivas</h3>
+        <p>Prototipado y desarrollo de videojuegos 2D y 3D enfocados en mecánicas ágiles y entornos conectados.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="empresa">
+    <h2>Información Corporativa</h2>
+    <div class="company-box">
+      <div class="company-item">
+        <strong>Razón Social</strong>
+        <span>NOBATEK SpA</span>
+      </div>
+      <div class="company-item">
+        <strong>Actividad Principal</strong>
+        <span>Desarrollo de Software y Servicios Informáticos (CIIU 620900)</span>
+      </div>
+      <div class="company-item">
+        <strong>Ubicación</strong>
+        <span>Puerto Montt, Región de Los Lagos, Chile</span>
+      </div>
+      <div class="company-item" id="contacto">
+        <strong>Contacto Oficial</strong>
+        <span>nobatek61@gmail.com</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 NOBATEK SpA. Todos los derechos reservados. Puerto Montt, Chile.</p>
+  </footer>
+
+</body>
+</html>
